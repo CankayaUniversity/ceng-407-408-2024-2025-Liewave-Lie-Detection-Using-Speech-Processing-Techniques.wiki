@@ -80,17 +80,13 @@ Finally, we conclude that speech processing techniques present a respectable rou
 [1] P. Ekman, *Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage*, 4th ed., W.W. Norton, 2009.  
 [2] J. Hirschberg et al., "Prosody and deception detection," *Proceedings of Speech Prosody 2004*, 2004, pp. 123-132.  
 [DOI: 10.21437/SpeechProsody.2004-12](https://doi.org/10.21437/SpeechProsody.2004-12)  
-[3] E. Shriberg et al., "Acoustic-prosodic indicators of deception in speech: Cross-corpus evaluation," *Proceedings of IEEE ICASSP 2012*, 2012, pp. 4829-4832.  
-[DOI: 10.1109/ICASSP.2012.6289010](https://doi.org/10.1109/ICASSP.2012.6289010)  
-[4] V. Pérez-Rosas, R. Mihalcea, and A. Narvaez, "Cross-cultural deception detection," *Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)*, 2014, pp. 440-450.  
-[DOI: 10.3115/v1/D14-1051](https://doi.org/10.3115/v1/D14-1051)  
+[3] E. Shriberg et al., "Acoustic-prosodic indicators of deception in speech: Cross-corpus evaluation," *Proceedings of IEEE ICASSP 2012*, 2012, pp. 4829-4832.
+[4] V. Pérez-Rosas, R. Mihalcea, and A. Narvaez, "Cross-cultural deception detection," *Proceedings of the 2014 Conference on Empirical Methods in Natural Language Processing (EMNLP)*, 2014, pp. 440-450.   
 [5] C. Fuller, D. Biros, and R. Wilson, "Decision support for deception detection: A machine learning approach," *Decision Support Systems*, vol. 46, no. 3, pp. 673-684, 2009.  
 [DOI: 10.1016/j.dss.2008.11.007](https://doi.org/10.1016/j.dss.2008.11.007)  
 [6] S. I. Levitan, M. An, and J. Hirschberg, "Acoustic-prosodic and lexical cues to deception and trust: Deciphering variation across gender, personality, and culture," *Proceedings of Interspeech 2018*, 2018, pp. 409-413.  
-[DOI: 10.21437/Interspeech.2018-2007](https://doi.org/10.21437/Interspeech.2018-2007)  
 [7] A. Vrij, *Detecting Lies and Deceit: Pitfalls and Opportunities*, 2nd ed., Wiley, 2008.  
 [Link: https://www.wiley.com/en-us/Detecting+Lies+and+Deceit%3A+Pitfalls+and+Opportunities%2C+2nd+Edition-p-9780470516249](https://www.wiley.com/en-us/Detecting+Lies+and+Deceit%3A+Pitfalls+and+Opportunities%2C+2nd+Edition-p-9780470516249)  
 [8] T. Baltrušaitis, P. Robinson, and L.-P. Morency, "OpenFace: An open source facial behavior analysis toolkit," *Proceedings of IEEE Winter Conference on Applications of Computer Vision (WACV)*, 2016, pp. 1-10.  
 [DOI: 10.1109/WACV.2016.7477553](https://doi.org/10.1109/WACV.2016.7477553)  
 [9] A. Kumar, S. G. Koolagudi, and K. S. Rao, "Speech emotion recognition using deep learning," *International Conference on Advances in Computing, Communications and Informatics (ICACCI)*, 2017, pp. 116-121.  
-[DOI: 10.1109/ICACCI.2017.8125838](https://doi.org/10.1109/ICACCI.2017.8125838) 
