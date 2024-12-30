@@ -1,5 +1,5 @@
 # Software Requirements Specification (SRS)
-## Phone-based Lie Detector Using Speech Processing
+## LieWave: Lie Detection Using Speech Processing Techniques
 **Version**: 1.3  
 **Prepared by**: Team 202418  
 **Date**: December 6, 2024  
