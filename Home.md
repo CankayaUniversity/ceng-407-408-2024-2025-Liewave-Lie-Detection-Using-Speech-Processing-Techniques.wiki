@@ -16,5 +16,13 @@
 | [Melih Taşkın](https://github.com/melihoverflow5) | 202111070 |
 ---
 
+## Table of Contents
+
+- [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Liewave-Lie-Detection-Using-Speech-Processing-Techniques/wiki/Literature-Review:-Lie-Detection-Using-Speech-Processing-Techniques)
+- [Software Requirements Document](https://github.com/yourusername/LieWave/wiki/Software-Requirements-Document)
+- [Work Plan](https://github.com/yourusername/LieWave/wiki/Work-Plan)
+- [Website](https://liewave.renderforestsites.com)
+---
+
 ## Advisor
 Prof. Dr. Hayri Sever
