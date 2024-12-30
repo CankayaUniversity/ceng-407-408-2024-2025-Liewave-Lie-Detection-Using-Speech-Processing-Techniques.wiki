@@ -149,6 +149,6 @@ The system operates on mobile platforms, including Android and iOS, and requires
 | Name             | Role       | Contact Information                     |
 |------------------|------------|-----------------------------------------|
 | Çağrı Başaran   | Developer  | [c2011015@student.cankaya.edu.tr](mailto:c2011015@student.cankaya.edu.tr) |
-| Onur Güven      | Developer  | [c201611028@cankaya.edu.tr](mailto:201611028@cankaya.edu.tr)               |
+| Onur Güven      | Developer  | [c201611028@student.cankaya.edu.tr](mailto:c201611028@cankaya.edu.tr)               |
 | Eray Yıkar      | Developer  | [c2011074@student.cankaya.edu.tr](mailto:c2011074@student.cankaya.edu.tr) |
 | Melih Taşkın    | Developer  | [c2111070@student.cankaya.edu.tr](mailto:c2111070@student.cankaya.edu.tr) |
