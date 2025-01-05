@@ -1,5 +1,5 @@
 # Software Design Document (SDD)  
-## Lie Detection Using Speech Processing Techniques  
+## LieWave: Lie Detection Using Speech Processing Techniques  
 
 ---
 
