@@ -315,9 +315,10 @@ For each functional requirement of the lie detection system, the following templ
 
 #### Level-0 Diagram  
 ![level 0 dfd](https://github.com/user-attachments/assets/2e784b9c-db8a-4733-bbaa-1533738ce4ef)
-![level 1 dfd](https://github.com/user-attachments/assets/63cce285-7e9c-43b1-8d0f-89d9bd511248)
+
 
 #### Level-1 Diagram  
+![level 1 dfd](https://github.com/user-attachments/assets/63cce285-7e9c-43b1-8d0f-89d9bd511248)
 
 ---
 
