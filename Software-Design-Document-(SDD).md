@@ -125,8 +125,9 @@ The system is composed of four main components:
 # 4. Interface Design  
 
 - **Login Screen**
-![UI1](https://github.com/user-attachments/assets/b69a699e-c053-4cdc-af6e-412135f1ac74)
-  
 
-- **Lie Detection Screen**  
+![UI1](https://github.com/user-attachments/assets/1403fbf2-f661-4611-81e0-36a7b0cd01fe)
+
+- **Lie Detection Screen** 
+ 
 ![UI2](https://github.com/user-attachments/assets/d9d08ab0-dcec-42a2-95c7-e4a321375633)
