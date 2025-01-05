@@ -1,154 +1,177 @@
-# Software Requirements Specification (SRS)
-## LieWave: Lie Detection Using Speech Processing Techniques
-**Version**: 1.3  
-**Prepared by**: Team 202418  
-**Date**: December 6, 2024  
-**Institution**: Cankaya University  
+
+# Software Requirements Specification (SRS)  
+## LieWave: Lie Detection Using Speech Processing Techniques  
 
 ---
 
-## Table of Contents
-1. [Introduction](#1-introduction)
-   - [1.1 Purpose](#11-purpose)
-   - [1.2 Document Conventions](#12-document-conventions)
-   - [1.3 Intended Audience and Reading Suggestions](#13-intended-audience-and-reading-suggestions)
-   - [1.4 Product Scope](#14-product-scope)
-   - [1.5 References](#15-references)
-2. [Overall Description](#2-overall-description)
-   - [2.1 Product Perspective](#21-product-perspective)
-   - [2.2 Product Functions](#22-product-functions)
-   - [2.3 User Classes and Characteristics](#23-user-classes-and-characteristics)
-   - [2.4 Operating Environment](#24-operating-environment)
-   - [2.5 Design and Implementation Constraints](#25-design-and-implementation-constraints)
-   - [2.6 Assumptions and Dependencies](#26-assumptions-and-dependencies)
-3. [System Features](#3-system-features)
-4. [Functional Requirements](#4-functional-requirements)
-5. [Non-functional Requirements](#5-non-functional-requirements)
-6. [Limitations and Future Work](#6-limitations-and-future-work)
-   - [6.1 Limitations](#61-limitations)
-   - [6.2 Future Work](#62-future-work)
-7. [Appendix A: Glossary](#7-appendix-a-glossary)
-8. [Appendix B: Team Members](#8-appendix-b-team-members)
+## 1. Introduction  
+
+### 1.1 Purpose of this Document  
+This Software Requirements Specification (SRS) document serves as a comprehensive guide for the development of a lie detection system using speech processing techniques. It outlines the functional and technical requirements, providing a framework to guide the development team in creating an efficient and accurate system. The document ensures that all stakeholders have a clear understanding of project objectives, constraints, and deliverables.  
+
+### 1.2 Scope of the Project  
+The project focuses on developing a system capable of detecting deception by analyzing speech patterns. Using machine learning algorithms (e.g., Support Vector Machines, Decision Trees) and deep learning techniques (e.g., CNN, LSTM), the system extracts and processes features like pitch, intonation, and emotional cues.  
+
+Key features include:  
+- Robust pipeline for speech preprocessing, feature extraction, and model training.  
+- Real-time analysis with pre-trained models for high accuracy.  
+- Applications in security, law enforcement, and psychological research.  
+- Developed in Python with tools like Librosa, TensorFlow, and PyTorch.  
+
+The deliverables include a web-based user interface, datasets for training and testing, and model evaluation reports to ensure transparency and reliability.  
 
 ---
 
-## 1. Introduction
+## 2. General Description  
 
-### 1.1 Purpose
-The purpose of this Software Requirements Specification (SRS) is to define the requirements for a phone-based lie detection system utilizing speech processing techniques. This system aims to provide a non-invasive, accessible, and accurate tool for detecting lies through speech analysis.
+The project develops a speech-based lie detection system leveraging advanced AI models. The system analyzes acoustic (e.g., pitch, speech rate), prosodic (e.g., rhythm, intonation), and emotional (e.g., stress, anxiety) features in speech to detect deception.  
 
-### 1.2 Document Conventions
-This document follows the IEEE 830 standards for Software Requirements Specifications. All technical terms and abbreviations are explained in the [Appendix A: Glossary](#7-appendix-a-glossary) section.
+Key features:  
+- Preprocessing of speech data to extract features.  
+- Training and evaluation of machine learning models, including SVM, CNN, and LSTM.  
+- A web-based interface for real-time input and output interaction.  
+- Visualization tools for speech data insights.  
 
-### 1.3 Intended Audience and Reading Suggestions
-The document is structured for a diverse audience, including:
-- **Developers**: To understand the requirements and technical specifications.
-- **Project Managers**: To ensure that the scope and requirements align with project goals.
-- **Testers**: To create relevant test cases.
-- **Stakeholders**: To understand the project's capabilities and limitations.
+### 2.1 Glossary  
 
-### 1.4 Product Scope
-The phone-based lie detection application will use advanced speech analysis algorithms to identify deceptive behaviors. The system will analyze acoustic, prosodic, and emotional speech features to provide real-time feedback. The primary application areas include:
-- **Security**
-- **Psychology**
-- **General public usage**
-
-### 1.5 References
-- Ekman, P. *Telling Lies: Clues to Deceit in the Marketplace, Politics, and Marriage* (2009).
-- Columbia SRI-Colorado Corpus Dataset.
-
----
-
-## 2. Overall Description
-
-### 2.1 Product Perspective
-The application processes user-provided speech inputs to determine whether they are truthful or deceptive. It uses a combination of machine learning models to analyze speech features.  
-The system consists of:
-- A mobile app that collects audio input from users.
-- Backend services utilizing machine learning models to analyze features such as pitch, intonation, and pauses.  
-Results are displayed on the user's device in an easy-to-understand format.
-
-**System Architecture Overview**  
-![System Architecture Diagram](#)  
-*Placeholder: Add a system architecture diagram here, showing data flow from the user to the backend and back to the user.*
-
-### 2.2 Product Functions
-- Record or upload speech samples.
-- Process and analyze acoustic, prosodic, and emotional markers.
-- Provide feedback on the likelihood of deception.
-- Store previous analyses for user review.
-
-### 2.3 User Classes and Characteristics
-Target users include:
-- **Psychologists**: To assess the psychological state of individuals.
-- **Law Enforcement Personnel**: To assist in investigations by providing additional tools to detect deception.
-- **General Users**: For personal use or curiosity.
-
-### 2.4 Operating Environment
-The system operates on mobile platforms, including Android and iOS, and requires internet connectivity to process the speech samples using the backend server.
-
-### 2.5 Design and Implementation Constraints
-- **Audio Quality**: High-quality audio input is required for accurate processing.
-- **Privacy**: The system must comply with privacy regulations, ensuring user data is protected.
-
-### 2.6 Assumptions and Dependencies
-- Users have access to smartphones with sufficient processing power.
-- A reliable internet connection is available for backend processing.
-- Machine learning models are pre-trained on diverse datasets.
+| **Term**                | **Definition**                                                                                                                                             |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AI (Artificial Intelligence) | A branch of computer science focused on creating systems capable of performing tasks requiring human intelligence.                                     |
+| ML (Machine Learning)        | A subset of AI where algorithms learn patterns from data to make predictions or decisions.                                                             |
+| DL (Deep Learning)           | A subset of ML that uses neural networks with many layers to analyze complex patterns in data.                                                         |
+| Speech Processing           | Techniques used to analyze and process speech signals for various applications.                                                                        |
+| Acoustic Features           | Characteristics of sound, such as pitch, intensity, and formant frequency, used in speech analysis.                                                   |
+| Prosodic Features           | Speech attributes related to rhythm, intonation, and stress, providing insights into cognitive and emotional states.                                   |
+| Emotion Recognition         | The process of identifying emotions in speech or other forms of data through analysis and modeling.                                                   |
+| LSTM (Long Short-Term Memory)| A type of recurrent neural network (RNN) effective in processing sequential data, such as speech signals.                                             |
+| SVM (Support Vector Machine)| A machine learning algorithm used for classification and regression tasks by finding an optimal decision boundary.                                     |
+| Librosa                    | A Python library for analyzing and extracting features from audio signals.                                                                              |
+| TensorFlow/PyTorch         | Popular frameworks for implementing and training machine learning and deep learning models.                                                             |
+| Dataset                    | A collection of data samples used for training and testing machine learning models.                                                                     |
+| User                       | An individual interacting with the lie detection system, typically providing audio input for analysis.                                                  |
 
 ---
 
-## 3. System Features
-- **Speech Feature Extraction**: Extracts acoustic, prosodic, and emotional markers from the speech input.
-- **Deception Analysis**: Utilizes machine learning models to determine if the speech is deceptive.
-- **Real-time Feedback**: Provides immediate results on the likelihood of deception.
-- **User-friendly Visualization**: Displays results in a graphical form for easy understanding.
+### 2.2 User Characteristics  
+
+- **Technical Proficiency:** Users need basic computing skills to upload audio files.  
+- **Professional Background:** Primary users include professionals in law enforcement, psychological research, and security.  
+- **Training Requirements:** Minimal training required; includes a help guide and tooltips.  
+- **Problem-Solving Skills:** Users should interpret the system's outputs for their specific contexts.  
+- **Adaptability:** Users must integrate this tool into existing workflows.  
 
 ---
 
-## 4. Functional Requirements
-- Record and process audio input.
-- Provide deception analysis in under 5 seconds.
-- Display results clearly as 'Truthful' or 'Deceptive'.
-- Allow users to save and review previous analyses.
+### 2.3 Overview of Functional Requirements  
+
+- **Speech Analysis:** Analyze audio input files to extract acoustic, prosodic, and emotional features.  
+- **Lie Detection:** Classify speech as deceptive or truthful using machine learning models.  
+- **Real-Time Processing:** Provide real-time or near-real-time analysis.  
+- **User Interface:** User-friendly web interface for audio input and result visualization.  
+- **Visualization Tools:** Graphical representations of speech patterns to highlight deception-related features.  
+- **Model Customization:** Update or retrain models with new datasets.  
+- **Data Security:** Ensure secure handling of user data.  
 
 ---
 
-## 5. Non-functional Requirements
-- **Performance**: The system must process audio within 5 seconds.
-- **Accuracy**: The application aims for an accuracy of 85% or higher.
-- **Usability**: The user interface should be intuitive and accessible.
-- **Scalability**: The system must handle concurrent user requests effectively.
+### 2.4 General Constraints and Assumptions  
+
+#### Constraints  
+1. **Hardware Requirements:** Performance depends on server computational capabilities.  
+2. **Dataset Availability:** Model accuracy depends on dataset quality.  
+3. **Real-Time Limitations:** Limited by audio file size and server resources.  
+4. **Internet Dependency:** Requires stable internet for system access.  
+
+#### Assumptions  
+1. **User Proficiency:** Users possess basic computer skills.  
+2. **Speech Quality:** Audio input must be clear with minimal background noise.  
+3. **Ethical Use:** Assumes ethical and legal use of the system.  
+4. **Model Accuracy:** Accuracy depends on training data and model optimization.  
 
 ---
 
-## 6. Limitations and Future Work
+## 3. Specific Requirements  
 
-### 6.1 Limitations
-- Small dataset size limits model accuracy.
-- Cultural and linguistic differences impact generalization.
+### 3.1 Interface Requirements  
 
-### 6.2 Future Work
-- Expand datasets for greater diversity, including different languages and accents.
-- Integrate real-time analysis capabilities for live conversations.
-- Develop a desktop version of the application for expanded use cases.
+#### 3.1.1 User Interface  
+- **Real-Time Data Visualization:** Display analysis results with key detected features.  
+- **Interactive Dashboard:** Show metrics like deception probability and emotional states.  
+- **Audio Upload Interface:** Simple interface for uploading audio files.  
+
+#### 3.1.2 Hardware Interface  
+- **Computing Power:** Requires high-performance CPUs and GPUs.  
+- **Audio Input Devices:** Support standard microphones for real-time capture.  
+- **Peripheral Support:** Compatible with basic input/output devices.  
+
+#### 3.1.3 Software Interface  
+- **Python Environment:** Compatibility with Python and necessary libraries.  
+- **Model Integration:** Seamless integration of machine learning models.  
+- **Database Support:** Use of PostgreSQL for storing results and logs.  
+- **Operating System Support:** Compatible with Ubuntu and Windows.  
+
+#### 3.1.4 Communication Interfaces  
+- **Data Exchange Protocols:** Secure and efficient data exchange.  
+- **API Integration:** Connect with external services for data sharing.  
+- **Real-Time Communication Support:** Minimize latency during real-time processing.  
 
 ---
 
-## 7. Appendix A: Glossary
-- **AP (Acoustic Parameters)**: Characteristics like pitch and volume.
-- **RP (Rhythmic Parameters)**: Features such as speech rate and pauses.
-- **EM (Emotional Markers)**: Stress and anxiety indicators in speech.
-- **ML (Machine Learning)**: Algorithms used for data analysis.
-- **DL (Deep Learning)**: Advanced models for processing complex datasets.
+### 3.3 Non-Functional Requirements  
+
+1. **Performance:** Process speech data and generate results within 1000ms.  
+2. **Reliability:** Ensure 99% uptime, supporting up to 100 simultaneous users.  
+3. **Usability:** Achieve a System Usability Scale (SUS) score of 80 or higher.  
+4. **Scalability:** Handle 50% increase in data load with minimal performance impact.  
+5. **Maintainability:** Modular architecture with unit test coverage of 90% or more.  
+6. **Security:** AES-256 encryption for storage, TLS 1.3 for transmission.  
+7. **Compatibility:** Compatible with 90% of common hardware and software configurations.  
+8. **Portability:** Export trained models in standard formats like ONNX.  
+9. **Compliance:** Adhere to GDPR, CCPA, and ISO/IEC 22989 standards.  
+10. **Accessibility:** Conform to WCAG 2.1 Level AA guidelines.  
 
 ---
 
-## 8. Appendix B: Project Team Members
+## 4. Analysis-UML  
 
-| Name             | Role       | Contact Information                     |
-|------------------|------------|-----------------------------------------|
-| Çağrı Başaran   | Developer  | [c2011015@student.cankaya.edu.tr](mailto:c2011015@student.cankaya.edu.tr) |
-| Onur Güven      | Developer  | [c1611028@student.cankaya.edu.tr](mailto:c201611028@cankaya.edu.tr)               |
-| Eray Yıkar      | Developer  | [c2011074@student.cankaya.edu.tr](mailto:c2011074@student.cankaya.edu.tr) |
-| Melih Taşkın    | Developer  | [c2111070@student.cankaya.edu.tr](mailto:c2111070@student.cankaya.edu.tr) |
+### 4.1 Use Cases  
+
+#### 4.1.1 Use Case Diagram  
+![Use Case 1](https://github.com/user-attachments/assets/804f2115-6851-45c3-b943-9ed948cacd32)
+![Use Case 2](https://github.com/user-attachments/assets/74ed0be1-5b66-4a4b-b49e-5dad3eb81e13)
+![Use Case 3](https://github.com/user-attachments/assets/90bf634e-e912-4c1a-b97d-9cd4b52bdfc2)
+![Use Case 4](https://github.com/user-attachments/assets/f9c03ed3-2b67-4d86-a1a2-9b35818d6061)
+
+#### 4.1.2 Describe Use Cases  
+
+| **Use Case Number** | **Use Case Name**                | **Actor** | **Description**                                                                                   |  
+|----------------------|----------------------------------|-----------|---------------------------------------------------------------------------------------------------|  
+| Use Case 1           | User Registration and Authentication | User      | Users create an account or log in to access the app.                                              |  
+| Use Case 2           | Real-Time Lie Detection         | User      | Users record or stream audio for lie detection.                                                  |  
+| Use Case 3           | Analysis of Recorded Conversations | User      | Users upload pre-recorded files for analysis.                                                    |  
+| Use Case 4           | View History and Reports        | User      | Users review past lie detection reports.                                                         |  
+
+---
+
+### 4.2 Functional Modeling (DFD)  
+
+#### Level-0 Diagram  
+![level 0 dfd](https://github.com/user-attachments/assets/2e784b9c-db8a-4733-bbaa-1533738ce4ef)
+![level 1 dfd](https://github.com/user-attachments/assets/63cce285-7e9c-43b1-8d0f-89d9bd511248)
+
+#### Level-1 Diagram  
+
+---
+
+## 5. Conclusion  
+The "Lie Detection Using Speech Processing Techniques" project aims to provide a fast, accurate, and non-invasive method for detecting deception. Utilizing advanced AI and speech processing technologies, it offers applications in fields like law enforcement, security, and psychological research.  
+
+---
+
+## 6. References and Resources  
+
+- **Librosa Documentation:** [https://librosa.org/](https://librosa.org/)  
+- **TensorFlow Documentation:** [https://www.tensorflow.org/](https://www.tensorflow.org/)  
+- **PyTorch Documentation:** [https://pytorch.org/](https://pytorch.org/)  
+- **Columbia SRI-Colorado Corpus**  
+- **Deceptive Speech Corpus**  
