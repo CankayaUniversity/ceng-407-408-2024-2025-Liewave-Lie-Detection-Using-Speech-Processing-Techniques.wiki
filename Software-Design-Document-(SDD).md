@@ -43,7 +43,7 @@ The project is designed to detect deceptive behavior by analyzing speech feature
 - **Machine Learning Module**:  
   - Analyzes extracted features using traditional ML models (SVM) and deep learning architectures (CNN, LSTM).  
 
-- **Web-Based Interface**:  
+- **Mobile-Based Interface**:  
   - Provides a user-friendly platform for uploading audio, analyzing results, and offering graphical visualizations.  
 
 - **Visualization Tools**:  
