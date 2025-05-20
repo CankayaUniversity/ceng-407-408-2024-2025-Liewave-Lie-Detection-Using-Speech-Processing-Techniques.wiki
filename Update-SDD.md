@@ -1,161 +1,133 @@
-#  Software Design Document (SDD)
-
-## LieWave: Lie Detection Using Speech Processing Techniques
-
----
-
-##  1. Introduction
-
-This document provides a detailed description of the software design for the **LieWave** project, which focuses on detecting deception through speech processing. The system analyzes **acoustic**, **prosodic**, and **emotional** features using machine learning techniques. The design choices outlined here serve as a development roadmap and align stakeholder expectations.
+# Software Design Document (SDD)  
+## LieWave: Lie Detection Using Speech Processing Techniques  
 
 ---
 
-### 1.1 Purpose
+## 1. Introduction  
 
-The purpose of this document is to outline the design and architectural choices of the system and guide development. Main goals:
+This document provides a detailed description of the software design for the **"Lie Detection Using Speech Processing Techniques"** project. The system analyzes acoustic, prosodic, and emotional features to detect deception. It outlines the project's purpose, scope, and components, focusing on technical details and architectural decisions.  
 
-- Establishing a comprehensive software design framework  
-- Guiding the engineering and testing teams  
-- Aligning stakeholders on the technical scope  
+The project serves as a roadmap for guiding the development team and stakeholders, integrating speech analysis and machine learning to deliver an effective solution for detecting deceptive behavior.  
 
----
+### 1.1 Purpose  
 
-### 1.2 Definitions
+The purpose of this document is to outline the design and architectural choices for the **Lie Detection Using Speech Processing Techniques** project and provide guidance during development. Key objectives include:  
 
-| Term                      | Definition                                                             |
-|---------------------------|------------------------------------------------------------------------|
-| Lie Detection             | Identifying deception using speech signals                             |
-| Speech Processing         | Techniques for analyzing and extracting features from speech           |
-| CNN                       | Convolutional Neural Network for structured data (e.g., spectrograms)  |
-| LSTM                      | Long Short-Term Memory network for sequential audio data               |
-| Librosa                   | Python library for audio feature extraction                            |
-| TensorFlow / PyTorch      | Frameworks for deep learning model development                         |
-| Deceptive Speech Corpus   | Dataset for training deception detection models                        |
+- Establishing a comprehensive framework for system design.  
+- Providing a clear roadmap for the engineering team.  
+- Aligning stakeholders' understanding of the project.  
 
----
+### 1.2 Definitions  
 
-## 2. System Overview
-
-The LieWave system aims to classify speech as truthful or deceptive using advanced AI.
+| Term                      | Definition                                                                                       |  
+|---------------------------|--------------------------------------------------------------------------------------------------|  
+| Lie Detection             | The process of identifying deception by analyzing speech features.                               |  
+| Speech Processing         | Techniques used to analyze and extract features from speech signals.                             |  
+| CNN (Convolutional Neural Network) | A deep learning model used to analyze structured data such as speech.                      |  
+| LSTM (Long Short-Term Memory)      | A type of neural network effective for sequential data like audio.                        |  
+| Librosa                   | A Python library for audio analysis and feature extraction.                                      |  
+| TensorFlow/PyTorch        | Frameworks used for building and training machine learning models.                                |  
+| Deceptive Speech Corpus   | A dataset designed for research in speech-based deception detection.                             |  
 
 ---
 
-### 2.1 System Components
+## 2. System Overview  
 
-####  Speech Preprocessing Module
-- Audio cleaning and segmentation
-- Acoustic feature extraction via **Librosa**
+The project is designed to detect deceptive behavior by analyzing speech features. It combines advanced speech processing techniques and machine learning methodologies to achieve this goal.  
 
-####  Machine Learning Module
-- SVM for traditional classification
-- CNN/LSTM for deep learning-based deception detection
+### 2.1 System Components  
 
-####  Mobile Interface
-- Built with Flutter
-- Allows file upload, real-time recording, and result viewing
+- **Speech Preprocessing Module**:  
+  - Utilizes Librosa for audio cleaning, segmentation, and extraction of acoustic features.  
 
-####  Visualization Tools
-- Graphical output of pitch, prosody, and emotional cues
+- **Machine Learning Module**:  
+  - Analyzes extracted features using traditional ML models (SVM) and deep learning architectures (CNN, LSTM).  
 
----
+- **Mobile-Based Interface**:  
+  - Provides a user-friendly platform for uploading audio, analyzing results, and offering graphical visualizations.  
 
-### 2.2 System Interaction
+- **Visualization Tools**:  
+  - Offers graphical representations of speech patterns (e.g., pitch fluctuations, stress markers) for analysis.  
 
-1. **Audio Input:** Real-time or uploaded audio is collected  
-2. **Preprocessing:** Noise removal and feature extraction  
-3. **Model Analysis:** Processed features sent to ML model  
-4. **Result Display:** Output (Truth, Lie, Uncertain) shown in-app  
+### 2.2 System Interaction  
 
----
+1. **Audio Input**: Users upload audio files or record in real-time.  
+2. **Preprocessing**: Audio files are cleaned, and key features are extracted after noise removal.  
+3. **Model Analysis**: Extracted features are analyzed to classify results as "truthful" or "deceptive."  
+4. **Result Display**: Analysis results are visualized and presented to users.  
 
-### 2.3 Key Technologies and Tools
+### 2.3 Key Technologies and Tools  
 
-| Component              | Technology                      |
-|------------------------|----------------------------------|
-| Language               | Python (Backend), Dart (Frontend) |
-| Libraries              | Librosa, TensorFlow, PyTorch     |
-| Frameworks             | Flask (API), Flutter (App)       |
-| ML Serving             | TensorFlow Serving               |
-| Database               | PostgreSQL                       |
-| Deployment             | Docker                           |
+- **Programming Language**: Python, Dart  
+- **Libraries**: Librosa, TensorFlow, PyTorch  
+- **Databases**: PostgreSQL for storing analysis results  
+- **Frameworks**: Flutter(Mobile), Flask (backend), TensorFlow Serving (model deployment)  
+- **Deployment**: Docker for platform-independent and portable infrastructure  
 
----
+# 3. System Design  
 
-##  3. System Design
+This section provides a comprehensive description of the system architecture, its components, and how they interact to fulfill the functional requirements outlined in the Software Requirements Specification (SRS).  
 
-A comprehensive breakdown of the architectural and behavioral design.
+## 3.1 Architectural Design  
 
----
+### 3.1.1 System Architecture Overview  
 
-### 3.1 Architectural Design
+The system is composed of four main components:  
 
-#### 3.1.1 System Architecture Overview
+1. **Mobile App (Frontend)**:  
+   - Provides an interface for users to interact with the system.  
+   - Allows users to upload audio files, record real-time audio, and view analysis results.  
 
-- **Mobile App (Frontend):**
-  - User interface for login, audio upload, real-time detection
+2. **Server (Backend)**:  
+   - Acts as the intermediary between the mobile app and the machine learning model.  
+   - Handles user authentication, audio file processing, and data storage.  
+   - Invokes the machine learning model for analysis and returns results to the frontend.  
 
-- **Backend Server:**
-  - Handles authentication, audio handling, model interaction
+3. **Machine Learning Model**:  
+   - Hosted on the server, trained to analyze speech patterns and classify them as truthful or deceptive.  
+   - Processes audio features such as pitch, prosody, and emotional markers to generate results.  
 
-- **ML Model Server:**
-  - Receives features, returns classification (Truth/Lie/Uncertain)
+4. **Database**:  
+   - Stores user data, audio files, and analysis results securely.  
 
-- **Database:**
-  - Stores user data, audio metadata, and analysis results
+### 3.1.2 Architecture Diagram  
 
----
-
-#### 3.1.2 Architecture Diagram
-
->  _Diagram Placeholder:_  
-> ![Architecture Diagram](architecturelast)
+![architecturelast](https://github.com/user-attachments/assets/5d89f0ea-076b-474c-a8e4-5b806e64b833)
 
 ---
 
-### 3.2 Class Diagram
+## 3.2 Class Diagram  
 
->  _Diagram Placeholder:_  
-> ![Class Diagram](classdiagram)
-
----
-
-### 3.3 System Modelling
-
-#### 3.3.1 Lie Detection Workflow
-
-**Activity Diagram:**  
-![Lie Detection Activity Diagram](activitiy_LieDetection)
-
-**Sequence Diagram:**  
-![Lie Detection Sequence Diagram](sequence_LieDetection)
+![classdiagram](https://github.com/user-attachments/assets/708d0052-7a81-4c8e-839f-6e2bb6697509)
 
 ---
 
-#### 3.3.2 Authentication Workflow
+## 3.3 System Modelling  
 
-**Activity Diagram:**  
-![Authentication Activity Diagram](activity_auth)
+### 3.3.1 Lie Detection  
 
-**Sequence Diagram:**  
-![Authentication Sequence Diagram](sequence_auth)
+#### Activity Diagram 1  
+![activitiy_LieDetection](https://github.com/user-attachments/assets/da3f65da-3ed5-4c8f-a89d-726f4c1652e9)
 
----
+#### Sequence Diagram 1
+![sequence_LieDetection](https://github.com/user-attachments/assets/d8329a30-83d4-481c-84b6-4cc7c14608ff)
 
-##  4. Interface Design
+### 3.3.2 Authentication  
 
-Below are mockups representing the key screens of the mobile interface:
+#### Activity Diagram 2
+![activity_auth](https://github.com/user-attachments/assets/47fa03cf-9cf5-4e03-bd38-fc147ff722c5)
 
----
-
-### 4.1 Login Screen
-
-> ![Login UI](UI1)
+#### Sequence Diagram 2  
+![sequence_auth](https://github.com/user-attachments/assets/451b6626-17e0-453b-b90f-7eaa35b5e167)
 
 ---
 
-### 4.2 Lie Detection Screen
+# 4. Interface Design  
 
-> ![Lie Detection UI](UI2)
+- **Login Screen**
 
----
+![UI1](https://github.com/user-attachments/assets/1403fbf2-f661-4611-81e0-36a7b0cd01fe)
 
+- **Lie Detection Screen** 
+ 
+![UI2](https://github.com/user-attachments/assets/d9d08ab0-dcec-42a2-95c7-e4a321375633)
