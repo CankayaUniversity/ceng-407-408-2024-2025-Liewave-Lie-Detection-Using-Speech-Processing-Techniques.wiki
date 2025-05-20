@@ -106,17 +106,7 @@ Analyze pre-recorded `.wav` audio files.
 | Login fails | Wrong credentials | Reset password or check third-party login status |
 
 ---
-
-##  6. Support
-
-For help or feedback:
-
-- **Email:** liewave-support@cunet.edu.tr  
-- **GitHub Issues:** [github.com/liewave/issues](https://github.com/liewave/issues)
-
----
-
-##  7. About
+##  6. About
 
 LieWave is a final-year project developed at Çankaya University under the supervision of Hayri Sever. The system combines speech processing libraries like Librosa with machine learning models (SVM, CNN, LSTM) for intelligent deception detection. Results are displayed in a user-friendly interface, providing both real-time and offline analysis options.
 
