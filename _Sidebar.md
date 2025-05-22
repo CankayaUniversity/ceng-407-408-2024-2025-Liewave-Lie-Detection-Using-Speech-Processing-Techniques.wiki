@@ -8,6 +8,7 @@
 - [Work Plan 407](Work-Plan-407)
 - [Work Plan 408](Work-Plan-408)
 - [Project Website](https://liewave.renderforestsites.com)
+- [User Manual](User-Manual)
 - [Project Report](Project-Report)
 - [Project Poster](Project-Poster)
 - [Project Video](Project-Video)
