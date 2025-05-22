@@ -6,7 +6,7 @@
 ---
 ## Advisor
 Prof. Dr. Hayri Sever
----
+
 ## Team Members
 
 | Name                 | Student Number      |
