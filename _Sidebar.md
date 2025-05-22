@@ -9,3 +9,5 @@
 - [Work Plan 408](Work-Plan-408)
 - [Project Website](https://liewave.renderforestsites.com)
 - [Project Report](Project-Report)
+- [Project Poster](Project-Poster)
+- [Project Video](Project-Video)
