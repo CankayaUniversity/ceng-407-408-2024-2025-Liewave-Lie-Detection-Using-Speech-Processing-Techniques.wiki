@@ -4,7 +4,9 @@
 **LieWave** is a mobile app that uses advanced machine learning models to detect lies by analyzing speech patterns. It processes audio inputs to identify subtle cues in tone, pace, and linguistic features, providing real-time insights with a lie probability score.
 
 ---
-
+## Advisor
+Prof. Dr. Hayri Sever
+---
 ## Team Members
 
 | Name                 | Student Number      |
@@ -23,6 +25,3 @@
 - [Work Plan](https://github.com/yourusername/LieWave/wiki/Work-Plan)
 - [Website](https://liewave.renderforestsites.com)
 ---
-
-## Advisor
-Prof. Dr. Hayri Sever
