@@ -1,1 +1,1 @@
-Access to project poster from [here](https://www.youtube.com/shorts/UXdWcapJPdA).
+Access to project video from [here](https://www.youtube.com/shorts/UXdWcapJPdA).
